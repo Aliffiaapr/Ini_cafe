@@ -1,0 +1,47 @@
+/* Styling untuk Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #007bff; /* Mengubah warna navbar menjadi biru */
+    padding: 10px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.logo-text {
+    color: white; /* Menjaga teks logo tetap putih agar kontras dengan biru */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar-center ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar-center ul li {
+    margin-right: 20px;
+}
+
+.navbar-center ul li a {
+    color: white; /* Teks link berwarna putih agar kontras dengan biru */
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navbar-center ul li a:hover {
+    text-decoration: underline;
+}

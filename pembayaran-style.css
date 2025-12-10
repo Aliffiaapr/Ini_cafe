@@ -1,0 +1,107 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    padding: 20px;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Tabel Pesanan */
+table {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color:#CD5C5C;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background-color: #CD5C5C;
+    color: #fff;
+    font-weight: bold;
+}
+
+table td {
+    background-color: #f9f9f9;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f1f1f1;
+}
+
+table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Total Pembayaran */
+h2 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-top: 20px;
+    text-align: center;
+}
+
+h2 a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #007BFF;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+h2 a:hover {
+    text-decoration: underline;
+}
+
+/* Tombol Konfirmasi Pembayaran */
+button {
+    display: block;
+    width: 200px;
+    margin: 30px auto;
+    padding: 12px;
+    background-color: #87CEFA;
+    color: black;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #40E0D0;
+}
+
+/* Link Kembali ke Menu */
+h2 a {
+    text-align: center;
+    font-size: 1rem;
+    color: #007BFF;
+    text-decoration: none;
+}
+
+h2 a:hover {
+    text-decoration: underline;
+}

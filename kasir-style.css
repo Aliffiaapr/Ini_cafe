@@ -1,0 +1,113 @@
+/* --- KASIR-STYLE.CSS YANG DIREVISI --- */
+
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+    padding: 20px;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Tabel Struk Pembayaran */
+table {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #F08080; /* Light Coral */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background-color: #FFA07A; /* Light Salmon */
+    color: #fff;
+    font-weight: bold;
+}
+
+table td {
+    background-color: #f9f9f9;
+}
+
+table tbody tr:hover {
+    background-color: #f0f0f0;
+}
+
+/* Total Pembayaran */
+h2 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Container untuk Tombol */
+.button-group {
+    text-align: center;
+    margin: 30px auto;
+    max-width: 800px;
+}
+
+/* Tombol Cetak dan Simpan PDF */
+button {
+    /* Hapus display: block; width: 200px; margin: 30px auto; dari sini */
+    padding: 12px 25px; /* Padding disesuaikan */
+    background-color: #66CDAA; /* Medium Aquamarine - Tombol Cetak */
+    color: black;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    margin: 5px; /* Jarak antar tombol */
+}
+
+/* Styling spesifik untuk Simpan PDF (jika perlu dibedakan) */
+#save-pdf {
+    background-color: #40E0D0; /* Turquoise */
+    color: white;
+}
+
+button:hover {
+    background-color: #48D1CC; /* Medium Turquoise */
+}
+
+/* Styling untuk pesan error/tidak ada data (sekarang menggunakan <p> di template PHP) */
+p {
+    text-align: center;
+    font-size: 1.2rem;
+    color: red;
+    margin-top: 20px;
+}
+
+/* Styling untuk tautan Kembali ke Menu */
+h2 a {
+    color: #007bff; /* Warna biru standar */
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+h2 a:hover {
+    text-decoration: underline;
+}

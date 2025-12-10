@@ -1,0 +1,110 @@
+body, h1, p, a, button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9; 
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('coffee-bg.jpg');
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background: #ffffff;
+    padding: 20px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.header-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header-logo img {
+    max-width: 120px;
+    height: auto;
+    margin-bottom: 10px;
+}
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #2a9d8f;
+}
+
+p {
+    font-size: 1em;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+button {
+    background-color: #2a9d8f;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #21867a;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+p a {
+    color: #2a9d8f;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+p a:hover {
+    color: #1f776d;
+}
+
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    button {
+        font-size: 1em;
+        padding: 8px 16px;
+    }
+
+    .button-group {
+        display: flex;
+        flex-direction: column;
+        gap: 10px; 
+        margin-top: 20px;
+    }
+    button.admin {
+        background-color: #8d6e63; 
+        color: #ffffff; 
+    }
+    button.admin:hover {
+        background-color: #6d4c41;
+    }
+}
+

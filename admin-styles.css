@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+/* Styling untuk kontainer utama */
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Styling untuk kotak-kotak */
+.box {
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Styling untuk form input */
+input[type="text"], input[type="number"], input[type="file"] {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Styling untuk tombol */
+button {
+    padding: 10px 20px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Tombol tambah menu */
+button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Menata tombol Edit dan Hapus */
+button.edit, button.delete {
+    padding: 10px 20px;
+    width: 100%; /* Membuat tombol memiliki lebar 100% agar panjangnya sama */
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button.edit {
+    background-color: #28a745; /* Warna hijau untuk tombol Edit */
+    color: white;
+}
+
+button.edit:hover {
+    background-color: #218838; /* Warna hijau yang lebih gelap saat hover */
+}
+
+button.delete {
+    background-color: #dc3545; /* Warna merah untuk tombol Hapus */
+    color: white;
+}
+
+button.delete:hover {
+    background-color: #c82333; /* Warna merah yang lebih gelap saat hover */
+}
+
+/* Styling untuk tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+/* Base style untuk semua pesan alert */
+.box {
+    padding: 15px;
+    margin-bottom: 20px; /* Mengganti margin-bottom: 20px dari inline style */
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+/* Kategori SUCCESS (Operasi berhasil) */
+.box.alert-success {
+    color: #155724; /* Hijau Tua */
+    background-color: #d4edda; /* Hijau Muda */
+    border-color: #c3e6cb;
+}
+
+/* Kategori ERROR (Operasi gagal) */
+.box.alert-error {
+    color: #721c24; /* Merah Tua */
+    background-color: #f8d7da; /* Merah Muda */
+    border-color: #f5c6cb;
+}
+
+/* Kategori INFO (Pesanan Selesai Diproses) */
+.box.alert-info {
+    color: #0c5460; /* Biru Tua */
+    background-color: #d1ecf1; /* Biru Muda */
+    border-color: #bee5eb;
+}
+
+.order-table th { 
+    background-color: #f7a072; 
+    color: white; 
+}
+
+/* Styling untuk tombol Cetak Struk di tabel pesanan (menggantikan inline style) */
+.order-table button { 
+    background-color: #4CAF50; 
+    color: white; 
+    border: none; 
+    padding: 5px 10px; 
+    cursor: pointer; 
+}
+

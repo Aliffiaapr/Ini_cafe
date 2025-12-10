@@ -1,0 +1,111 @@
+/* Reset dasar */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #444;
+    margin-top: 20px;
+}
+
+/* Gaya tabel */
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #FF7F50; /* Warna tabel utama */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table thead tr {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+}
+
+table thead th, table tbody td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center; /* Tengah horizontal */
+    vertical-align: middle; /* Tengah vertikal */
+}
+
+/* Warna alternatif untuk baris genap */
+table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Gambar dalam tabel */
+table img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100px;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Tombol aksi */
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Form di dalam tabel */
+form {
+    display: inline-block;
+}
+
+input[type="number"] {
+    width: 50px;
+    padding: 5px;
+    margin-right: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    text-align: center;
+}
+
+/* Tombol pembayaran di kiri bawah */
+h2 form {
+    text-align: left;
+    margin: 20px auto;
+    width: 90%; /* Menyesuaikan dengan tabel */
+}
+
+h2 button {
+    display: block;
+    background-color: #FF4500;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    text-align: center;
+    margin-left:5%; /* Posisi tombol di kiri */
+    width: 8%;
+}
+
+h2 button:hover {
+    background-color: #FF6347;
+}
